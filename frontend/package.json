@@ -19,7 +19,7 @@
     "@reduxjs/toolkit": "^2.5.0",
     "add": "^2.0.6",
     "alias": "^0.0.5",
-    "axios": "^1.7.9",
+    "axios": "^1.22.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "colors": "^1.4.0",
